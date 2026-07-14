@@ -1,0 +1,192 @@
+====================================================
+ Welcome to the To-Do List Manager with Local Storage
+====================================================
+
+===== TO-DO LIST MANAGER =====
+1. Add Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task Completed
+6. Mark Task Pending
+7. Search Task by Title
+8. Filter Tasks (Status / Priority / Category)
+9. Sort Tasks (Due Date / Priority)
+10. View Overdue Tasks
+11. Task Summary
+12. Exit
+==============================
+Enter selection (1-12): 1
+
+--- Add New Task ---
+Enter Title: Java Generics Study
+Enter Description: Study wildcards and bounded type parameters.
+Select Priority:
+  1. LOW
+  2. MEDIUM
+  3. HIGH
+  4. CRITICAL
+Enter choice (1-4): 3
+Select Category:
+  1. PERSONAL
+  2. STUDY
+  3. WORK
+  4. HEALTH
+  5. SHOPPING
+  6. OTHER
+Enter choice (1-6): 2
+Enter Due Date (YYYY-MM-DD): 2026-08-01
+
+✔ Task added successfully. ID: T-1001
+
+===== TO-DO LIST MANAGER =====
+1. Add Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task Completed
+6. Mark Task Pending
+7. Search Task by Title
+8. Filter Tasks (Status / Priority / Category)
+9. Sort Tasks (Due Date / Priority)
+10. View Overdue Tasks
+11. Task Summary
+12. Exit
+==============================
+Enter selection (1-12): 1
+
+--- Add New Task ---
+Enter Title: Production Bug Fix
+Enter Description: Fix NPE in transaction service database connection.
+Select Priority:
+  1. LOW
+  2. MEDIUM
+  3. HIGH
+  4. CRITICAL
+Enter choice (1-4): 4
+Select Category:
+  1. PERSONAL
+  2. STUDY
+  3. WORK
+  4. HEALTH
+  5. SHOPPING
+  6. OTHER
+Enter choice (1-6): 3
+Enter Due Date (YYYY-MM-DD): 2026-07-15
+
+✔ Task added successfully. ID: T-1002
+
+===== TO-DO LIST MANAGER =====
+1. Add Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task Completed
+6. Mark Task Pending
+7. Search Task by Title
+8. Filter Tasks (Status / Priority / Category)
+9. Sort Tasks (Due Date / Priority)
+10. View Overdue Tasks
+11. Task Summary
+12. Exit
+==============================
+Enter selection (1-12): 2
+
+--- All Tasks ---
+┌────────────────────────────────────────────────────────┐
+│ ID: T-1001                                             │
+│ Title: Java Generics Study                             │
+│ Status: PENDING                                        │
+│ Category: STUDY                                        │
+│ Priority: HIGH                                         │
+│ Due Date: 2026-08-01                                   │
+│ Created: 2026-07-14                                    │
+│ Completed: N/A                                         │
+├────────────────────────────────────────────────────────┤
+│ Description: Study wildcards and bounded type parame...│
+└────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────┐
+│ ID: T-1002                                             │
+│ Title: Production Bug Fix                              │
+│ Status: PENDING                                        │
+│ Category: WORK                                         │
+│ Priority: CRITICAL                                     │
+│ Due Date: 2026-07-15                                   │
+│ Created: 2026-07-14                                    │
+│ Completed: N/A                                         │
+├────────────────────────────────────────────────────────┤
+│ Description: Fix NPE in transaction service database...│
+└────────────────────────────────────────────────────────┘
+
+===== TO-DO LIST MANAGER =====
+1. Add Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task Completed
+6. Mark Task Pending
+7. Search Task by Title
+8. Filter Tasks (Status / Priority / Category)
+9. Sort Tasks (Due Date / Priority)
+10. View Overdue Tasks
+11. Task Summary
+12. Exit
+==============================
+Enter selection (1-12): 5
+
+--- Mark Task Completed ---
+Enter Task ID: T-1002
+
+✔ Task marked COMPLETED successfully. ID: T-1002
+
+===== TO-DO LIST MANAGER =====
+1. Add Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task Completed
+6. Mark Task Pending
+7. Search Task by Title
+8. Filter Tasks (Status / Priority / Category)
+9. Sort Tasks (Due Date / Priority)
+10. View Overdue Tasks
+11. Task Summary
+12. Exit
+==============================
+Enter selection (1-12): 11
+
+=========================================
+             TASK SUMMARY REPORT         
+=========================================
+Total Tasks Managed: 2
+Overdue Tasks Alert: 0
+-----------------------------------------
+Breakdown by Status:
+  PENDING     : 1
+  IN_PROGRESS : 0
+  COMPLETED   : 1
+-----------------------------------------
+Breakdown by Priority:
+  LOW         : 0
+  MEDIUM      : 0
+  HIGH        : 1
+  CRITICAL    : 1
+=========================================
+
+===== TO-DO LIST MANAGER =====
+1. Add Task
+2. View All Tasks
+3. Update Task
+4. Delete Task
+5. Mark Task Completed
+6. Mark Task Pending
+7. Search Task by Title
+8. Filter Tasks (Status / Priority / Category)
+9. Sort Tasks (Due Date / Priority)
+10. View Overdue Tasks
+11. Task Summary
+12. Exit
+==============================
+Enter selection (1-12): 12
+
+✔ Data saved successfully to local CSV store. Goodbye!
